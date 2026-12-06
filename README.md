@@ -1112,3 +1112,7 @@ Her `git push` veya `pull request` yapıldığında [`.github/workflows/ci.yml`]
 Bu proje [MIT Lisansı](LICENSE) altında açık kaynak olarak sunulmuştur. TEKNOFEST Savaşan İHA yarışmasına katılan tüm öğrenci ve mühendis takımlarının geliştirmesine ve kullanımına açıktır.
 
 Uçuşlarınızda başarılar dileriz! 🚀🦅
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
