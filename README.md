@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-savasan-iha-aerocombat`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -759,7 +763,7 @@ python tools/train_self_play_league.py --generations 3 --steps 200 --output logs
 ## 📂 Dizin Yapısı
 
 ```text
-teknofest_savasan_iha/
+teknofest-savasan-iha-aerocombat/
 ├── config/
 │   ├── default_config.yaml         # Kamera, sunucu, otopilot, kilitlenme ve geofence ayarları
 │   └── competition_rules.yaml      # TEKNOFEST şartname parametreleri ve ceza katsayıları
@@ -873,8 +877,8 @@ teknofest_savasan_iha/
 
 ### 1. Depoyu Klonlayın ve Sanal Ortamı Kurun:
 ```bash
-git clone https://github.com/bahattinyunus/teknofest_savasan_iha.git
-cd teknofest_savasan_iha
+git clone https://github.com/bahattinyunus/teknofest-savasan-iha-aerocombat.git
+cd teknofest-savasan-iha-aerocombat
 
 python -m venv venv
 # Windows için:
