@@ -1,5 +1,5 @@
 <!-- TEKNOFEST-REPOSITORY-NAME:START -->
-> **Canonical repository:** `teknofest-savasan-iha-aerocombat`
+> **Canonical repository:** `teknofest-savasan-iha-kartal`
 <!-- TEKNOFEST-REPOSITORY-NAME:END -->
 
 <p align="center">
@@ -8,7 +8,7 @@
   </a>
 </p>
 
-# 🦅 AeroCombat - TEKNOFEST Savaşan İHA Otonom İt Dalaşı ve Görev Kontrol Sistemi
+# 🦅 KARTAL - TEKNOFEST Savaşan İHA Otonom İt Dalaşı ve Görev Kontrol Sistemi
 
 <div align="center">
 
@@ -27,7 +27,7 @@
 
 <br>
 
-<img src="docs/assets/hero_banner.jpg" alt="AeroCombat Autonomous Fighter UAV Dogfight System" width="100%" style="border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);">
+<img src="docs/assets/hero_banner.jpg" alt="KARTAL Autonomous Fighter UAV Dogfight System" width="100%" style="border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);">
 
 </div>
 
@@ -82,13 +82,13 @@ Yarışma esnasında takımların karşılaştığı başlıca zorluklar:
 * Uçuş sahası dışına çıkılmasıyla (-200 puan veya doğrudan diskalifiye) yarışmanın kaybedilmesi,
 * Gerçek yarışma sunucusunun yalnızca yarışma gününde erişilebilir olması nedeniyle önceden test yapılamamasıdır.
 
-**AeroCombat**, tüm bu riskleri sıfıra indirmek; takımların hem 100% simülasyon ortamında test yapabilmesini hem de sahada donanıma bağlandığında tek bir kod satırı değiştirmeden yarışabilmesini sağlamak amacıyla geliştirilmiştir.
+**KARTAL**, tüm bu riskleri sıfıra indirmek; takımların hem 100% simülasyon ortamında test yapabilmesini hem de sahada donanıma bağlandığında tek bir kod satırı değiştirmeden yarışabilmesini sağlamak amacıyla geliştirilmiştir.
 
 ---
 
 ## 🏛 Sistem Mimarisi
 
-AeroCombat, **Event-Driven (Olay Güdümlü)** ve **Modüler** bir mimari üzerine kuruludur. Alt sistemler birbirini kilitlemeden asenkron olarak haberleşir:
+KARTAL, **Event-Driven (Olay Güdümlü)** ve **Modüler** bir mimari üzerine kuruludur. Alt sistemler birbirini kilitlemeden asenkron olarak haberleşir:
 
 ```mermaid
 flowchart TD
@@ -657,7 +657,7 @@ python tools/export_flight_replay_3d.py
 
 ## ⚡ Otomatik Başsız (Headless) SITL Görev Koşturucu
 
-`simulation/sitl_runner.py`, AeroCombat aviyonik ve güdüm yığınını 100+ farklı senaryoda otomatik olarak kıyaslar:
+`simulation/sitl_runner.py`, KARTAL aviyonik ve güdüm yığınını 100+ farklı senaryoda otomatik olarak kıyaslar:
 
 ```bash
 # Toplu başsız it dalaşı testini koştur ve karne üret:
@@ -763,7 +763,7 @@ python tools/train_self_play_league.py --generations 3 --steps 200 --output logs
 ## 📂 Dizin Yapısı
 
 ```text
-teknofest-savasan-iha-aerocombat/
+teknofest-savasan-iha-kartal/
 ├── config/
 │   ├── default_config.yaml         # Kamera, sunucu, otopilot, kilitlenme ve geofence ayarları
 │   └── competition_rules.yaml      # TEKNOFEST şartname parametreleri ve ceza katsayıları
@@ -877,8 +877,8 @@ teknofest-savasan-iha-aerocombat/
 
 ### 1. Depoyu Klonlayın ve Sanal Ortamı Kurun:
 ```bash
-git clone https://github.com/bahattinyunus/teknofest-savasan-iha-aerocombat.git
-cd teknofest-savasan-iha-aerocombat
+git clone https://github.com/bahattinyunus/teknofest-savasan-iha-kartal.git
+cd teknofest-savasan-iha-kartal
 
 python -m venv venv
 # Windows için:
